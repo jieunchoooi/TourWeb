@@ -1,0 +1,26 @@
+package com.itwillbs.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
+@Controller
+public class BoardController {
+	
+	@GetMapping("/board/list")
+	public String list() {
+		System.out.println("BoardController list()");
+		return "notice/notice";
+	}
+	
+	@GetMapping("/board/content")
+	public String content() {
+		System.out.println("BoardController content()");
+		return "notice/content";
+	}
+	
+	@GetMapping("/board/program")
+	public String program() {
+		System.out.println("BoardController program()");
+		return "program/program";
+	}
+}
